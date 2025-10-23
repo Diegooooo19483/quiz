@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy
+pydantic
+alembic==1.11.1  # opcional si quieres migraciones
+python-multipart
+databases==0.6.0
